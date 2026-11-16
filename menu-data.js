@@ -140,7 +140,84 @@ window.MENU_DATA = {
               "meal": "lunch",
               "price": ""
             }
-          ]
+          ],
+          "meta": ""
+        },
+        "mealall_set": {
+          "items": [
+            {
+              "ko": "흑미밥/백미밥",
+              "zh": "黑米饭/白米饭",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "모둠버섯국",
+              "zh": "什锦蘑菇汤",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "돼지고기폭찹",
+              "zh": "酱汁猪排",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "베이컨감자채볶음",
+              "zh": "培根炒土豆丝",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "콩나물무침",
+              "zh": "拌黄豆芽",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "배추김치",
+              "zh": "辣白菜",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "잔치국수",
+              "zh": "清汤喜面",
+              "meal": "lunch",
+              "price": ""
+            }
+          ],
+          "meta": "₩6,700"
+        },
+        "mealall_bowls": {
+          "items": [
+            {
+              "ko": "양념치킨오므라이스",
+              "zh": "调味炸鸡蛋包饭",
+              "meal": "lunch",
+              "price": "7,000"
+            },
+            {
+              "ko": "뚝배기돈육양념찜",
+              "zh": "砂锅酱炖猪肉",
+              "meal": "lunch",
+              "price": "7,000"
+            },
+            {
+              "ko": "마제덮밥",
+              "zh": "日式拌面风盖饭",
+              "meal": "dinner",
+              "price": "6,500"
+            },
+            {
+              "ko": "소불고기덮밥",
+              "zh": "烤牛肉盖饭",
+              "meal": "dinner",
+              "price": "7,000"
+            }
+          ],
+          "meta": ""
         }
       }
     },
@@ -250,7 +327,84 @@ window.MENU_DATA = {
               "meal": "lunch",
               "price": ""
             }
-          ]
+          ],
+          "meta": ""
+        },
+        "mealall_set": {
+          "items": [
+            {
+              "ko": "기장밥/백미밥",
+              "zh": "小米饭/白米饭",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "옹심이만두국",
+              "zh": "土豆丸子饺子汤",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "쭈꾸미삼겹",
+              "zh": "小章鱼炒五花肉",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "새우까스&콘타르소스",
+              "zh": "炸虾排配玉米塔塔酱",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "아삭오이고추무침",
+              "zh": "凉拌脆青椒",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "배추김치",
+              "zh": "辣白菜",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "잔치국수",
+              "zh": "清汤喜面",
+              "meal": "lunch",
+              "price": ""
+            }
+          ],
+          "meta": "₩6,700"
+        },
+        "mealall_bowls": {
+          "items": [
+            {
+              "ko": "육회비빔밥",
+              "zh": "生拌牛肉拌饭",
+              "meal": "lunch",
+              "price": "7,500"
+            },
+            {
+              "ko": "짬뽕해물순두부찌개",
+              "zh": "炒码海鲜嫩豆腐汤",
+              "meal": "lunch",
+              "price": "7,000"
+            },
+            {
+              "ko": "돼지고기잡채짜장덮밥",
+              "zh": "猪肉杂菜炸酱盖饭",
+              "meal": "dinner",
+              "price": "6,000"
+            },
+            {
+              "ko": "스팸계란볶음밥",
+              "zh": "午餐肉鸡蛋炒饭",
+              "meal": "dinner",
+              "price": "6,000"
+            }
+          ],
+          "meta": ""
         }
       }
     },
@@ -348,7 +502,84 @@ window.MENU_DATA = {
               "meal": "lunch",
               "price": ""
             }
-          ]
+          ],
+          "meta": ""
+        },
+        "mealall_set": {
+          "items": [
+            {
+              "ko": "흑미밥/백미밥",
+              "zh": "黑米饭/白米饭",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "소고기우거지국",
+              "zh": "牛肉白菜帮汤",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "순살닭볶음탕",
+              "zh": "无骨辣炖鸡",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "두부김치",
+              "zh": "豆腐配炒泡菜",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "연근흑임자범벅",
+              "zh": "黑芝麻拌莲藕",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "깍두기",
+              "zh": "萝卜块泡菜",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "잔치국수",
+              "zh": "清汤喜面",
+              "meal": "lunch",
+              "price": ""
+            }
+          ],
+          "meta": "₩6,700"
+        },
+        "mealall_bowls": {
+          "items": [
+            {
+              "ko": "날치알쭈꾸미볶음밥",
+              "zh": "飞鱼籽小章鱼炒饭",
+              "meal": "lunch",
+              "price": "6,500"
+            },
+            {
+              "ko": "차돌육개장",
+              "zh": "肥牛辣牛肉汤",
+              "meal": "lunch",
+              "price": "7,000"
+            },
+            {
+              "ko": "치킨텐더카레덮밥",
+              "zh": "鸡柳咖喱盖饭",
+              "meal": "dinner",
+              "price": "6,500"
+            },
+            {
+              "ko": "오삼불고기덮밥",
+              "zh": "鱿鱼五花肉盖饭",
+              "meal": "dinner",
+              "price": "6,500"
+            }
+          ],
+          "meta": ""
         }
       }
     },
@@ -452,7 +683,84 @@ window.MENU_DATA = {
               "meal": "lunch",
               "price": ""
             }
-          ]
+          ],
+          "meta": ""
+        },
+        "mealall_set": {
+          "items": [
+            {
+              "ko": "기장밥/백미밥",
+              "zh": "小米饭/白米饭",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "콩비지찌개",
+              "zh": "豆渣汤",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "소불고기",
+              "zh": "烤牛肉",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "들기름막국수",
+              "zh": "紫苏油荞麦凉面",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "진미채야채무침",
+              "zh": "鱿鱼丝拌蔬菜",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "배추김치",
+              "zh": "辣白菜",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "잔치국수",
+              "zh": "清汤喜面",
+              "meal": "lunch",
+              "price": ""
+            }
+          ],
+          "meta": "₩6,700"
+        },
+        "mealall_bowls": {
+          "items": [
+            {
+              "ko": "닭불고기덮밥",
+              "zh": "烤鸡肉盖饭",
+              "meal": "lunch",
+              "price": "6,500"
+            },
+            {
+              "ko": "뚝배기알밥",
+              "zh": "砂锅鱼籽饭",
+              "meal": "lunch",
+              "price": "6,500"
+            },
+            {
+              "ko": "참치야채비빔밥",
+              "zh": "金枪鱼蔬菜拌饭",
+              "meal": "dinner",
+              "price": "6,500"
+            },
+            {
+              "ko": "삼겹김치구이덮밥",
+              "zh": "烤五花肉泡菜盖饭",
+              "meal": "dinner",
+              "price": "7,000"
+            }
+          ],
+          "meta": ""
         }
       }
     },
@@ -550,7 +858,78 @@ window.MENU_DATA = {
               "meal": "lunch",
               "price": ""
             }
-          ]
+          ],
+          "meta": ""
+        },
+        "mealall_set": {
+          "items": [
+            {
+              "ko": "비벼주는비빔밥&계란후라이",
+              "zh": "现拌拌饭配煎蛋",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "아욱된장국",
+              "zh": "冬葵大酱汤",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "돼지불백",
+              "zh": "烤猪肉",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "칠리꼬마김말이",
+              "zh": "甜辣小紫菜卷",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "떠먹는요거트",
+              "zh": "酸奶",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "배추김치",
+              "zh": "辣白菜",
+              "meal": "lunch",
+              "price": ""
+            },
+            {
+              "ko": "잔치국수",
+              "zh": "清汤喜面",
+              "meal": "lunch",
+              "price": ""
+            }
+          ],
+          "meta": "₩6,700"
+        },
+        "mealall_bowls": {
+          "items": [
+            {
+              "ko": "새우필라프&계란후라이",
+              "zh": "虾仁炒饭配煎蛋",
+              "meal": "lunch",
+              "price": "6,500"
+            },
+            {
+              "ko": "스팸김치찌개",
+              "zh": "午餐肉泡菜汤",
+              "meal": "lunch",
+              "price": "7,000"
+            },
+            {
+              "ko": "순살안동찜닭덮밥",
+              "zh": "无骨安东炖鸡盖饭",
+              "meal": "dinner",
+              "price": "6,500"
+            }
+          ],
+          "meta": ""
         }
       }
     },
@@ -613,7 +992,8 @@ window.MENU_DATA = {
               "meal": "dinner",
               "price": ""
             }
-          ]
+          ],
+          "meta": ""
         }
       }
     },
